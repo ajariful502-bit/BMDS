@@ -1,0 +1,8 @@
+{
+  "name": "Remix: Blood Donor Management System (BDMS)",
+  "description": "A comprehensive portal for finding blood donors, posting emergency blood requests, and managing donors, locations, and announcements.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
